@@ -1,0 +1,91 @@
+=============================================
+    LIBRARY BOOK MANAGEMENT SYSTEM - LOGIN
+=============================================
+
+1. Admin Login
+2. Student Login
+3. Student Registration
+0. Exit
+Choice: Enter 9-digit SAP ID: Enter full name: Create password (minimum 6 characters): Confirm password: Registration successful. You may now log in.
+
+1. Admin Login
+2. Student Login
+3. Student Registration
+0. Exit
+Choice: 
+=== STUDENT LOGIN ===
+Enter 0 as SAP ID to cancel login.
+SAP ID: Password: Invalid SAP ID or password.
+Attempts remaining: 2
+1. Try again
+0. Return to main menu
+Choice: 
+1. Admin Login
+2. Student Login
+3. Student Registration
+0. Exit
+Choice: 
+=== ADMIN LOGIN ===
+Enter 0 as username to cancel login.
+Admin username: Admin password: Admin login successful.
+
+=== ADMIN MENU ===
+1. Display all books
+2. Search book by ID
+3. Issue book to registered student
+4. Return book
+5. Available books
+6. Issued books
+7. Add new book
+8. Issued book report
+9. Library statistics
+10. List registered students
+0. Logout
+Choice: Enter book ID to issue: Enter registered student SAP ID: SUCCESS: Book 101 issued to Abhinav Kumar (590040710).
+
+=== ADMIN MENU ===
+1. Display all books
+2. Search book by ID
+3. Issue book to registered student
+4. Return book
+5. Available books
+6. Issued books
+7. Add new book
+8. Issued book report
+9. Library statistics
+10. List registered students
+0. Logout
+Choice: 
+1. Admin Login
+2. Student Login
+3. Student Registration
+0. Exit
+Choice: 
+=== STUDENT LOGIN ===
+Enter 0 as SAP ID to cancel login.
+SAP ID: Password: Login successful. Welcome, Abhinav Kumar!
+
+=== STUDENT MENU: Abhinav Kumar ===
+1. View all books
+2. Search book
+3. Available books
+4. My borrowed books
+5. Change password
+0. Logout
+Choice: 
+Books borrowed by Abhinav Kumar (590040710):
+101    The C Programming Language          Kernighan and Ritchie     Issued      
+
+=== STUDENT MENU: Abhinav Kumar ===
+1. View all books
+2. Search book
+3. Available books
+4. My borrowed books
+5. Change password
+0. Logout
+Choice: 
+1. Admin Login
+2. Student Login
+3. Student Registration
+0. Exit
+Choice: Goodbye!
