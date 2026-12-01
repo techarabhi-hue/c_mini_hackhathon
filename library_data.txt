@@ -1,0 +1,10 @@
+101|The C Programming Language|Kernighan and Ritchie|0|-|-
+102|Let Us C|Yashavant Kanetkar|0|-|-
+103|Programming in ANSI C|E Balagurusamy|0|-|-
+104|Data Structures in C|Reema Thareja|0|-|-
+105|Computer Fundamentals|P K Sinha|0|-|-
+106|Clean Code|Robert C Martin|0|-|-
+107|Introduction to Algorithms|Cormen and others|0|-|-
+108|Operating System Concepts|Silberschatz and others|0|-|-
+109|Database System Concepts|Korth and others|0|-|-
+110|Computer Networks|Andrew S Tanenbaum|0|-|-
